@@ -1,6 +1,6 @@
 # 👋 Hey, I'm Nick
 
-I'm a backend and data engineer working in fintech, based in Guildford, UK. I've spent my career on both sides of the stack — building backend services and data systems — and I care a lot about doing engineering well, whatever the layer.
+I'm a backend and data engineer working in fintech, based UK. I've spent my career on both sides of the stack — building backend services and data systems — and I care a lot about doing engineering well, whatever the layer.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nsantiagoblair/nsantiagoblair/output/github-contribution-grid-snake-dark.svg" />
